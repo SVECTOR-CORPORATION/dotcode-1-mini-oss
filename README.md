@@ -1,5 +1,7 @@
 <p align="center">
-  <img alt="dotcode-1-mini" src="https://github.com/SVECTOR-CORPORATION/dotcode-1-mini-oss/blob/main/dotcode-1-mini-8b.jpg?raw=true">
+  <a href="https://spec-chat.tech">
+    <img src="dotcode-1-mini-8b.jpg" width="800px" alt=".dotcode-1-mini">
+  </a>
 </p>
 
 # .dotcode-1-mini
